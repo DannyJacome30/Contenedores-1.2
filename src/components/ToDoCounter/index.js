@@ -8,7 +8,7 @@ function ToDoCounter ({totalToDos,completedToDos,loading}){
             className='title'
 
         >
-            <a href="https://dannyjacome30.github.io/DannyJacome/" target="_blank"><img className="counter__img" alt="logo" src={logo} h/></a>
+            <a href="https://dannyjacome30.github.io/DannyJacome/"><img className="counter__img" alt="logo" src={logo} h/></a>
             <h2 className="counter__title-primary">TO DO</h2>
             <h3
                  className={`counter__subtitle ${!!loading && "counter__subtitle--loading"}`}
